@@ -1,4 +1,4 @@
-import LinkedArray from './LinkedArray.ts';
+import LinkedArray from './linked-array.ts';
 
 export type DeferCallback = (error?: Error | null) => void;
 export type DeferFunction = (calback: DeferCallback) => void;
